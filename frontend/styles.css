@@ -1,0 +1,33 @@
+/* styles.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #fafafa;
+}
+
+#canvas {
+  display: flex;
+  flex-direction: column; /* Важно: вертикально */
+  gap: 16px;              /* Расстояние между карточками */
+  /* padding уже есть, но можно оставить или убрать — по желанию */
+}
+
+.project-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  background: white;
+  width: 600px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.project-card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.project-card button {
+  padding: 4px 8px;
+  font-size: 14px;
+}
